@@ -1,0 +1,130 @@
+1.What is Web Application?
+
+2.what is Web Site?
+
+Identify the difference between Git  and Github and  GithubDesktop 
+
+STLC:-Software Testing Life Cycle
+    1:-Requirement Analysis---understand The requirements.
+    2:-Test Planning------- what to test,where to test, when to test, whom to test, how to test
+    3:-Test Design
+    4:-Test Execution
+
+What is Software Testing ?
+Software Testing is checking a product to find  defects and confirm it meets requirements and user expectations ,
+ before users find the problems.
+
+How is  a  Bug Born?
+Error(A human Slip ) -> Defect (The Mistake sits in the Code )-> Failure (The User sees it).
+
+The 7 Testing Principles
+Seven rules  every tester lives by
+1.Testing shows defects, not their absence
+2. Exhaustive Testing is impossible  
+3. Test early
+4.defects cluster
+5.pesticide paradox
+6. Context matters
+7.Buf-free != useful
+
+Gen AI Twist makes Principle 2 hits hardest can recieve  infinite questions.
+
+Golden Dataset:-Prompts and responses frequently asked by the users..
+
+
+Quality assurance 
+
+
+--------------------------------Assignment------------------------------------------
+1.negative product
+2.discount after total amount
+3.delivary 
+4.cost of headphones
+--------------------------------xxxx--------------------------------------------------
+
+
+template:-
+bug summary:-
+seveiarity(damage created to the application)
+Issue Type:-
+Frequency:-
+Environment:-
+Severity: The level of damage or impact caused by the defect on the application.
+Issue Type: The category of defect based on its impact on application functionality.
+Frequency: How often the issue occurs when performing the same action.
+Environment: The platform or setup where the issue is identified (e.g., OS, browser, device).
+Action Performed: The steps or actions performed to reproduce the issue.
+Expected Result: The result that should occur according to the application requirements.
+Actual Result: The result that actually occurs when performing the action.
+
+------------------------------------------------------------
+
+
+
+STLC At a Glance
+1:-Requirement Analysis
+2:-Test Planning
+3:-Test case Design
+4:-Environment setup
+5:-Test Execution
+6:-Test Closure
+
+
+A Simple Task
+** Map the STLC for an e-commerece release**
+Draw the stlc flow
+Six boxes on chat paper or a slide .Under each , write 2 activites specific to Cash on Delivary
+
+Phase-by-Phase Breakdown & COD Activities
+
+1. Requirement Analysis
+
+Activity 1: Analyze COD eligibility rules, including PIN code serviceability, minimum/maximum order value limits, and customer risk tiers (e.g., blocking COD for users with high return histories).
+
+Activity 2: Review functional specifications for COD checkout flows, OTP verification requirements, convenience fee calculations, and pre-delivery order cancellation policies.
+
+2. Test Planning
+
+Activity 1: Define the COD test scope, resource allocation, entry/exit criteria, and milestone schedules for the release cycle.
+
+Activity 2: Formulate a comprehensive test strategy covering third-party logistics (3PL) integrations, fraud prevention checks, and Return-to-Origin (RTO) workflows.
+
+3. Test Case Development
+
+Activity 1: Write positive and negative test cases for COD checkout validation, OTP confirmation, and boundary edge cases (e.g., cart values exceeding the maximum COD threshold).
+
+Activity 2: Design end-to-end scenarios for delivery agent app status updates, cash collection reconciliation, and RTO/refund workflows.
+
+4. Test Environment Setup
+
+Activity 1: Configure the staging environment with dummy COD payment options, SMS gateways (for OTPs), and serviceable/non-serviceable PIN code master data.
+
+Activity 2: Set up mock webhooks and APIs to simulate third-party delivery partner status updates (e.g., Out for Delivery, Cash Collected, Delivery Failed).
+
+5. Test Execution
+
+Activity 1: Execute end-to-end COD order flows from cart checkout and OTP verification through to final delivery status updates and invoice generation.
+
+Activity 2: Perform negative and edge-case testing, including unserviceable PIN codes, mid-transit order cancellations, and simulated failed delivery attempts.
+
+6. Test Cycle Closure
+
+Activity 1: Review COD test execution metrics, defect density, and pass/fail rates to provide formal QA sign-off for the release.
+
+Activity 2: Publish the COD Test Closure Report, document lessons learned regarding logistics API integrations, and archive the regression test suite for 
+
+
+
+------------------------------------------------------------------------------------------------
+ Six lenses to question any requirements
+  Who?-- which users , roles or devices does it apply to ?
+  What exactly?-- Are words like quickly or valid defined ?
+  Limits?--- Minimum ,maximum, boundaries,time windows.
+  Errors?--What happens when input is wrong or a step fails?
+  Conflicts?--Rules for inactive accounts and personal email usage
+  Missing?---Forget paasword and regestration Missing
+
+
+  ------------------------========================
+  Draft the academyBugs test Planning
+  Use the one-page format first ,then expand it into the full template during the capstone block

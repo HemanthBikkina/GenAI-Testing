@@ -1,0 +1,6 @@
+num1=input("Enter first number:")
+num2=input("Enter second number:")
+num3=input("Enter third number:")
+result=int(num1)+int(num2)+int(num3)
+print("result after addition :",result)
+print(f"Addition {num1},{num2} and {num3} is {result}")

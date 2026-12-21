@@ -1,0 +1,45 @@
+#Role Prompting
+-->
+Sets expertise, tone and focus
+
+Prompt:-
+You are an Senior QA engineer at an indian e-commerece company  review this checkout story and listthe 10 riskest test cases first
+Ex:-
+TC-01|valid login |email=ab@gmail.com,pwd=Valid@123|Dashboardopens
+
+
+
+Response:-
+
+Please share the checkout user story (including acceptance criteria, business rules, and any API details if available).
+
+I'll review it as a Senior QA Engineer for an Indian e-commerce platform and identify the 10 highest-risk test cases first, prioritizing:
+
+1. Payment failures, duplicate payments and transaction integrity.
+2. Order creation and inventory deduction.
+3. Cart price, discounts, coupons and GST calculations.
+4. COD and prepaid payment flows.
+5. Address validation and serviceability (PIN code).
+6. Concurrent checkout and stock availability.
+7. Payment gateway callback failures and timeouts.
+8. Order confirmation and notification consistency.
+9. Session expiry and retry scenarios.
+10. Security and unauthorized checkout scenarios.
+
+Expected test case format
+
+I'll use your exact pipe-separated format:
+
+text
+
+TC-01 | Valid checkout with prepaid payment | login=valid, cart=valid, address=serviceable, payment=success | Order placed successfully, payment captured once
+
+TC-02 | Prevent duplicate payment on retry | payment=success, user_clicks_pay_twice=true | Only one payment transaction and one order created
+
+TC-03 | Payment failure handling | payment_status=failed | Order not confirmed, payment failure message displayed
+
+TC-04 | Invalid delivery PIN code | pincode=invalid_or_unserviceable | Checkout blocked with appropriate error message
+
+Share the checkout story, and I'll return the 10 riskiest test cases ranked by business impact and failure probability, followed by additional positive, negative, boundary and edge-case scenarios.
+
+

@@ -1,0 +1,41 @@
+#Chain-of-thought
+
+Prompt:-
+
+Rule: ages 18 to 60 can appply
+First list the partitions
+then list the bboundary values
+then write one test case per value
+
+
+response:-
+
+
+1. Partitions (Equivalence Classes)
+
+Rule: Ages 18 to 60 can apply.
+
+- Valid partition: 18–60
+- Invalid partition 1: Below 18
+- Invalid partition 2: Above 60
+
+2. Boundary Values
+
+The boundary values are:
+
+- 17 – Just below the minimum
+- 18 – Minimum allowed age
+- 19 – Just above the minimum
+- 59 – Just below the maximum
+- 60 – Maximum allowed age
+- 61 – Just above the maximum
+
+3. Test Cases (One per Boundary Value)
+
+Test Case | Age | Expected Result
+TC01 | 17 | Not eligible
+TC02 | 18 | Eligible
+TC03 | 19 | Eligible
+TC04 | 59 | Eligible
+TC05 | 60 | Eligible
+TC06 | 61 | Not eligible

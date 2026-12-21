@@ -1,0 +1,25 @@
+#Structured Outout prompting
+prompt1:-
+Return only a json Array.Each item:
+{ "id","title","steps","expected"} for 2 login test cases.
+  
+  
+  
+  
+  
+  
+Response1:-
+
+[  {  "id": "LOGIN_001",  "title": "Verify login with valid credentials",  "steps": [  "Open the login page.",  "Enter a registered email address.",  "Enter the correct password.",  "Click the Login button."  ],  "expected": "User should successfully log in and be redirected to the dashboard or home page."  },  
+   {  "id": "LOGIN_002",  "title": "Verify login with invalid credentials",  "steps": [  "Open the login page.",  "Enter a registered email address.",  "Enter an incorrect password.",  "Click the Login button."  ],  "expected": "Login should fail, and an appropriate error message should be displayed. User should remain on the login page."  } 
+]
+
+
+
+
+
+Prompt2:-Return the response as a table format output for 10 testcases and it should contain the following fields "id","title","steps","expected"
+
+
+Response from Gemini:-
+

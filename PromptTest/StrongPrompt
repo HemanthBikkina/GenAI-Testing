@@ -1,0 +1,14 @@
+Six parts of a strong prompt
+
+
+1.Role:-You are a senior QA engineer at an Indian E-commerce Company
+======================================================================
+2.Context:-Knowledge
+===================================================================
+3.Task:-Write test cases for applying the coupon at checkout
+========================================================================
+4.Constaints:- Exactly 12 cases ; atleast 5 negative ; include boundaries $999,$998,$1000; use only the rules above
+========================================================================================================================
+5.Format:- A Table:ID| Title | Test Data| Expected Result
+=========================================================
+6.Example:-TC-01| valid coupon at $1000 | SAVE10, cart $1000|$100 off,"coupon applied"

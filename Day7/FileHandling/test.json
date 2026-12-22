@@ -1,0 +1,7 @@
+{
+    "Id": "TC_001",
+    "Title": "Verify Login Success",
+    "Preconditions": "User should be registered",
+    "Steps": "\n1. Open the application\n2. Enter valid credentials\n3. Click on login button",
+    "Expected Result": "User should be logged in successfully"
+}

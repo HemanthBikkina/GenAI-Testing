@@ -1,0 +1,16 @@
+[
+    {
+        "Id": "TC_001",
+        "Title": "Hero",
+        "Preconditions": "hello",
+        "Steps": "hi",
+        "Expected Result": "herrr"
+    },
+    {
+        "Id": "TC_002",
+        "Title": "heroo",
+        "Preconditions": "heroooo",
+        "Steps": "genAI",
+        "Expected Result": "GerAI"
+    }
+]

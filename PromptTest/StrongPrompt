@@ -12,3 +12,14 @@ Six parts of a strong prompt
 5.Format:- A Table:ID| Title | Test Data| Expected Result
 =========================================================
 6.Example:-TC-01| valid coupon at $1000 | SAVE10, cart $1000|$100 off,"coupon applied"
+
+
+
+=---=====================-----------------===========================------------------------==============================
+
+
+Prompt:-
+
+You are a Senior QA Enginner in Amazon E-Commerce Company
+Senario:- Updating the product  details in a E-Commerence Website
+
